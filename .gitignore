@@ -1,0 +1,7 @@
+Makefile
+objs/
+test/
+*.o
+*.so
+*.log
+*.pid
